@@ -24,10 +24,13 @@
     </modules>
 
     <properties>
+        <!-- 项目版本 -->
         <revision>0.0.1</revision>
+        <!-- 控制 java 版本 -->
         <java.version>17</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
+        <!-- 字符集 -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
