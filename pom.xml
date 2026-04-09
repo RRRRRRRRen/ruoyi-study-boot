@@ -46,6 +46,7 @@
         </dependencies>
     </dependencyManagement>
 
+    <!-- 依赖下载源配置 -->
     <repositories>
         <repository>
             <id>aliyunmaven</id>
