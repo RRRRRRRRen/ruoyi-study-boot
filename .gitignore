@@ -1,0 +1,11 @@
+### IntelliJ IDEA ###
+.idea
+
+### vscode ###
+.vscode
+
+### Mac ###
+.DS_Store
+
+### Build ###
+target/
