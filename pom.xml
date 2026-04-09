@@ -14,6 +14,15 @@
     <description>一个用于一步一步实现 ruoyi-vue-pro 项目的仓库</description>
     <url>https://github.com/YunaiV/ruoyi-vue-pro</url>
 
+    <modules>
+        <module>yudao-dependencies</module>
+        <module>yudao-server</module>
+        <module>yudao-framework</module>
+        <module>yudao-module-infra</module>
+        <module>yudao-module-system</module>
+        <module>yudao-module-bpm</module>
+    </modules>
+
     <properties>
         <revision>0.0.1</revision>
         <java.version>17</java.version>
