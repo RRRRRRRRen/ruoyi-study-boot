@@ -1,5 +1,6 @@
 package com.icecoke.yudao.framework.common.pojo;
 
+import com.icecoke.yudao.framework.common.enums.GlobalErrorCode;
 import lombok.Value;
 
 import java.io.Serializable;
@@ -21,7 +22,7 @@ public class CommonResult<T> implements Serializable {
     T data;
 
     public static <T> CommonResult<T> success(T data) {
-        return new CommonResult<>(0, null, data);
+        return new CommonResult<>(GlobalErrorCode.SUCCESS.getCode(), GlobalErrorCode.SUCCESS.getMsg(), data);
     }
 
     /**
@@ -48,10 +49,10 @@ public class CommonResult<T> implements Serializable {
     }
 
     public static boolean isSuccess(Integer code) {
-        return Objects.equals(code, 0);
+        return Objects.equals(code, GlobalErrorCode.SUCCESS.getCode());
     }
 
     public static boolean isSuccess(CommonResult result) {
-        return Objects.equals(result.getCode(), 0);
+        return Objects.equals(result.getCode(), GlobalErrorCode.SUCCESS.getCode());
     }
 }
