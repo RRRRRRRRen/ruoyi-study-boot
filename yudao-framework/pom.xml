@@ -10,7 +10,11 @@
     </parent>
 
     <artifactId>yudao-framework</artifactId>
-    <packaging>jar</packaging>
+
+    <packaging>pom</packaging>
+    <modules>
+        <module>yudao-common</module>
+    </modules>
 
     <dependencies>
         <dependency>
