@@ -1,6 +1,7 @@
 package com.icecoke.yudao.framework.common.pojo;
 
 import com.icecoke.yudao.framework.common.enums.GlobalErrorCode;
+import com.icecoke.yudao.framework.common.utils.ExceptionUtil;
 import lombok.Value;
 
 import java.io.Serializable;
@@ -43,9 +44,8 @@ public class CommonResult<T> implements Serializable {
      * format message params to CommonResult
      */
     public static <T> CommonResult<T> error(ErrorCode errorCode, Object... params) {
-        Integer code = errorCode.getCode();
-        String message = errorCode.getMsg();
-        return error(errorCode.getCode(), errorCode.getMsg());
+        String message = ExceptionUtil.doFormat(errorCode.getMsg(), params);
+        return error(errorCode.getCode(), message);
     }
 
     public static boolean isSuccess(Integer code) {

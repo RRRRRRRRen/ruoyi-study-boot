@@ -10,16 +10,9 @@
     </parent>
 
     <artifactId>yudao-framework</artifactId>
-
     <packaging>pom</packaging>
+
     <modules>
         <module>yudao-common</module>
     </modules>
-
-    <dependencies>
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-        </dependency>
-    </dependencies>
 </project>

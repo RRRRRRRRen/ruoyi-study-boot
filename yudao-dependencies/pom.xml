@@ -15,6 +15,7 @@
     <properties>
         <revision>0.0.1</revision>
         <spring.boot.version>3.5.9</spring.boot.version>
+        <hutool-5.version>5.8.42</hutool-5.version>
     </properties>
 
     <dependencyManagement>
@@ -25,6 +26,11 @@
                 <version>${spring.boot.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>cn.hutool</groupId>
+                <artifactId>hutool-all</artifactId>
+                <version>${hutool-5.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
