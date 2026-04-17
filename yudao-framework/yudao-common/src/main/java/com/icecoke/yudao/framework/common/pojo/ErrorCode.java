@@ -1,8 +1,10 @@
 package com.icecoke.yudao.framework.common.pojo;
 
-import lombok.Value;
+import lombok.AllArgsConstructor;
+import lombok.Data;
 
-@Value
+@Data
+@AllArgsConstructor
 public class ErrorCode {
     /**
      * error code
